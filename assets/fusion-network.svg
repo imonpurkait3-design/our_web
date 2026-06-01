@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1200" viewBox="0 0 1800 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Light AI fusion network background</title>
+  <desc id="desc">A soft abstract technology background with translucent nodes, connected lines, and floating interface fragments.</desc>
+  <defs>
+    <linearGradient id="wash" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fffd"/>
+      <stop offset="0.44" stop-color="#fff9ef"/>
+      <stop offset="1" stop-color="#f4f7ff"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.78"/>
+      <stop offset="1" stop-color="#e8fbf5" stop-opacity="0.55"/>
+    </linearGradient>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="24" stdDeviation="28" flood-color="#4a6170" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="1800" height="1200" fill="url(#wash)"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M96 246C243 182 341 293 488 225S742 141 918 226s296 49 438-29 237-78 363 12" stroke="#0d9488" stroke-opacity="0.13" stroke-width="4"/>
+    <path d="M120 820c195-112 315-92 458-16s305 103 485-5 317-166 569-31" stroke="#f45d48" stroke-opacity="0.12" stroke-width="5"/>
+    <path d="M222 520c132-71 238-46 355 16s235 63 342-10 226-115 389-30 255 95 383 22" stroke="#4f7cff" stroke-opacity="0.12" stroke-width="4"/>
+  </g>
+  <g stroke="#17191f" stroke-opacity="0.08" stroke-width="2">
+    <path d="M224 314 408 250 584 346 768 274 960 364 1148 274 1374 362 1572 296"/>
+    <path d="M174 694 362 624 554 712 742 638 924 732 1112 642 1322 716 1546 636"/>
+    <path d="M318 948 520 852 724 930 946 826 1182 914 1398 820 1620 910"/>
+    <path d="M408 250 554 712 960 364 1112 642 724 930 1322 716 1572 296"/>
+  </g>
+  <g filter="url(#softShadow)">
+    <rect x="108" y="390" width="306" height="172" rx="22" fill="url(#card)" stroke="#0d9488" stroke-opacity="0.2"/>
+    <rect x="1210" y="164" width="372" height="212" rx="24" fill="url(#card)" stroke="#f45d48" stroke-opacity="0.18"/>
+    <rect x="1192" y="800" width="340" height="196" rx="24" fill="url(#card)" stroke="#4f7cff" stroke-opacity="0.16"/>
+    <rect x="628" y="500" width="358" height="208" rx="26" fill="url(#card)" stroke="#f5b73f" stroke-opacity="0.22"/>
+  </g>
+  <g fill="#ffffff" stroke="#17191f" stroke-opacity="0.18" stroke-width="3">
+    <circle cx="224" cy="314" r="14"/>
+    <circle cx="408" cy="250" r="18"/>
+    <circle cx="584" cy="346" r="12"/>
+    <circle cx="768" cy="274" r="16"/>
+    <circle cx="960" cy="364" r="20"/>
+    <circle cx="1148" cy="274" r="12"/>
+    <circle cx="1374" cy="362" r="19"/>
+    <circle cx="1572" cy="296" r="14"/>
+    <circle cx="174" cy="694" r="13"/>
+    <circle cx="362" cy="624" r="20"/>
+    <circle cx="554" cy="712" r="15"/>
+    <circle cx="742" cy="638" r="18"/>
+    <circle cx="924" cy="732" r="13"/>
+    <circle cx="1112" cy="642" r="19"/>
+    <circle cx="1322" cy="716" r="16"/>
+    <circle cx="1546" cy="636" r="18"/>
+    <circle cx="318" cy="948" r="17"/>
+    <circle cx="520" cy="852" r="13"/>
+    <circle cx="724" cy="930" r="20"/>
+    <circle cx="946" cy="826" r="14"/>
+    <circle cx="1182" cy="914" r="18"/>
+    <circle cx="1398" cy="820" r="12"/>
+    <circle cx="1620" cy="910" r="20"/>
+  </g>
+  <g opacity="0.52">
+    <rect x="152" y="430" width="126" height="16" rx="8" fill="#0d9488"/>
+    <rect x="152" y="468" width="214" height="12" rx="6" fill="#17191f" opacity="0.26"/>
+    <rect x="152" y="500" width="168" height="12" rx="6" fill="#17191f" opacity="0.18"/>
+    <rect x="1260" y="212" width="184" height="18" rx="9" fill="#f45d48"/>
+    <rect x="1260" y="254" width="262" height="12" rx="6" fill="#17191f" opacity="0.22"/>
+    <rect x="1260" y="288" width="206" height="12" rx="6" fill="#17191f" opacity="0.16"/>
+    <rect x="1246" y="848" width="156" height="16" rx="8" fill="#4f7cff"/>
+    <rect x="1246" y="888" width="236" height="12" rx="6" fill="#17191f" opacity="0.2"/>
+    <rect x="684" y="552" width="152" height="18" rx="9" fill="#f5b73f"/>
+    <rect x="684" y="596" width="246" height="12" rx="6" fill="#17191f" opacity="0.2"/>
+    <rect x="684" y="630" width="198" height="12" rx="6" fill="#17191f" opacity="0.16"/>
+  </g>
+</svg>
